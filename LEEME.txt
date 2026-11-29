@@ -1,0 +1,39 @@
+MI ENTRENO - publicarla en GitHub y sincronizar tus aparatos (gratis)
+
+La app va cifrada y tus datos tambien. Sin la contrasena no se ven. Si la olvidas no se recupera.
+Usa en GitHub un nombre de usuario que no te identifique, oculta tu correo y activa la
+verificacion en dos pasos. Marca "Recordar" solo en aparatos con bloqueo de pantalla.
+
+A) Guarda tus datos actuales
+1. En la app de Claude: Perfil > Ajustes (rueda dentada) > Copiar mis datos. Guarda ese texto.
+
+B) Publica la app
+2. En github.com crea un repositorio PUBLICO llamado mi-entreno.
+3. Add file > Upload files: sube los archivos de este zip (descomprimido). Commit changes.
+4. Settings > Pages > Source: Deploy from a branch > main > / (root) > Save.
+
+C) Prepara la nube de tus datos
+5. Crea otro repositorio PRIVADO llamado mis-datos y marca "Add a README file".
+6. Foto de perfil > Settings > Developer settings > Personal access tokens >
+   Fine-grained tokens > Generate new token.
+   - Expiration: No expiration
+   - Repository access: Only select repositories > mis-datos
+   - Permissions > Repository permissions > Contents: Read and write
+   Copia la llave (solo se muestra una vez). No la pegues en ningun chat.
+
+D) Primer aparato (el movil)
+7. Abre https://TU-USUARIO.github.io/mi-entreno/ , pon la contrasena y marca "Recordar".
+8. Menu del navegador > Instalar aplicacion o Anadir a pantalla de inicio. Abre la app instalada.
+9. Perfil > Ajustes (rueda dentada) > Sincronizar entre aparatos: usuario, mis-datos, llave > Conectar.
+10. En Ajustes: Restaurar copia > pega el texto > Restaurar.
+11. En Ajustes: Descargar llave.json. Subelo al repositorio mi-entreno (Add file > Upload files).
+
+E) Otros aparatos
+12. Abre el mismo enlace y pon la contrasena. Tus datos apareceran solos.
+
+La sincronizacion ocurre al abrir y al salir de la app y cada minuto. Si cambias el mismo dato
+en dos aparatos sin conexion, queda el cambio mas reciente.
+Para actualizar la app, sube los archivos nuevos al repositorio mi-entreno y usa la misma
+contrasena: tus datos se conservan. Si cambias la llave de acceso, pulsa "Desconectar este
+aparato", conecta con la nueva y vuelve a subir llave.json.
+No funciona fuera de Claude: el asistente de IA ni la lectura de fotos de la bascula.
